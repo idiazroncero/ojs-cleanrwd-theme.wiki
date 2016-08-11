@@ -27,7 +27,7 @@ It is advisable not to unzip it _inside_ your OJS install. We are going to use t
 3. Enter your terminal and type `npm install -g grunt-cli` to install grunt globally.
 4. Type `gem install breakpoint` and `gem install compass` to install our dependencies.
 5. `cd` to your Clean-RWD download (the root, not the /clean-rwd folder!) ant type `npm install`. This will install grunt's dependencies in a node_modules folder. **Unlike other commands, this needs to be typed on the right path, inside the folder of the project**
-6 -We're ready!
+6. We're ready!
 
 ## Modify the _init file
 
