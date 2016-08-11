@@ -39,13 +39,45 @@ The file is sectioned, documented and mostly self-explanatory. For example, you 
 
     // Background-color for the whole webpage
     $background-color: #E9E9D6;
+
     // Background-color for the #container wrapper
     $container-background-color: #fff;
+
     // Background-color for the #header wrapper
     $header-background-color: #ff9900;
+
     // Background-color for the #nav wrapper
-    $nav-background-color: #333; 
+    $nav-background-color: #333;
+
     // Background-color for the #footer wrapper
     $footer-background-color: #E9E9D6; 
+
+You can for example change $nav-background-color to #ffffff in order to make it white.
+
+**NOTE:** It is **important** to honor the value types. If a unit is required to be set in px or %, do it. Changing value types can result on errors and/or unexpected results.
+
+## Compile
+
+Ok, now you have changed some values and want to see the results.
+
+We need to _compile_ the CSS. In other words, the .scss files you see need to be processed in order to output real, actual, new CSS with your modifications included.
+
+Go to the CLI (your terminal) and make sure you are on the Clean-RWD root folder (you can type `pwd` to make the terminal output your present directory).
+
+Now we are going to compile a non-minified version of the CSS in order to be able to inspect and debug it. Type:
+    grunt dev
+
+Grunt will do their tasks and output something like this:
+
+    Running "compass:dev" (compass) task
+        write clean-rwd/clean-rwd.css (0.931s)
+    
+    Running "postcss:process" (postcss) task
+    >> 1 processed stylesheet created.
+    >> 1 sourcemap created.
+
+    Done.
+
+
 
 
