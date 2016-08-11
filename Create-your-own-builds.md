@@ -65,6 +65,7 @@ We need to _compile_ the CSS. In other words, the .scss files you see need to be
 Go to the CLI (your terminal) and make sure you are on the Clean-RWD root folder (you can type `pwd` to make the terminal output your present directory).
 
 Now we are going to compile a non-minified version of the CSS in order to be able to inspect and debug it. Type:
+
     grunt dev
 
 Grunt will do their tasks and output something like this:
@@ -78,6 +79,31 @@ Grunt will do their tasks and output something like this:
 
     Done.
 
+Your CSS has been compiled to `clean-rwd/clean-rwd.css`. Now you can copy the whole clean-rwd folder and put it into your OJS install, inside `plugins/themes`.
 
+**NOTE:** If you have a fresh copy, you can only copy the `clean-rwd.css` file.
+
+Reload your page. You should see your changes.
+
+## Other Grunt commands
+
+    grunt prod
+
+Will output minified CSS. Do this when you want to upload a production-ready version of your stylesheets.
+
+    grunt watch:dev
+    grunt watch:prod
+
+Will start a watchdog. Instead of having to type on the CLI every time, this watchdog waits for changes to happen on your .scss files and then executes either `dev` or `prod` tasks.
+
+    grunt
+
+Will execute grunt:prod as the default task
+
+## Please note
+
+When editing `_init.scss` you have to know some of the inner workings and limitations of the styles.
+
+Go to the [Variables Guide] to learn more.
 
 
