@@ -12,7 +12,7 @@ This guide will help beginner users to install the required tools.
 ## Requirements
 
 - Linux or Mac
-- Some prior experience with CLI (Command Line Interface).
+- Some (little) prior experience with CLI (Command Line Interface).
 
 ## Download the project.
 
