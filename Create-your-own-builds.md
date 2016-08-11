@@ -22,11 +22,11 @@ It is advisable not to unzip it _inside_ your OJS install. We are going to use t
 
 ## Install the tools
 
-1 - Install [Node.js](https://nodejs.org/en/). Grunt.js needs the node package manager (npm).
-2 - Install [RubyGems](https://rubygems.org/pages/download). We also need the Ruby package manager for some dependencies.
-3 - Enter your terminal and type `npm install -g grunt-cli` to install grunt globally.
-4 - Type `gem install breakpoint` and `gem install compass` to install our dependencies.
-5 - `cd` to your Clean-RWD download (the root, not the /clean-rwd folder!) ant type `npm install`. This will install grunt's dependencies in a node_modules folder. **Unlike other commands, this needs to be typed on the right path, inside the folder of the project**
+1. Install [Node.js](https://nodejs.org/en/). Grunt.js needs the node package manager (npm).
+2. Install [RubyGems](https://rubygems.org/pages/download). We also need the Ruby package manager for some dependencies.
+3. Enter your terminal and type `npm install -g grunt-cli` to install grunt globally.
+4. Type `gem install breakpoint` and `gem install compass` to install our dependencies.
+5. `cd` to your Clean-RWD download (the root, not the /clean-rwd folder!) ant type `npm install`. This will install grunt's dependencies in a node_modules folder. **Unlike other commands, this needs to be typed on the right path, inside the folder of the project**
 6 -We're ready!
 
 ## Modify the _init file
