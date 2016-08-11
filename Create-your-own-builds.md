@@ -104,6 +104,6 @@ Will execute grunt:prod as the default task
 
 When editing `_init.scss` you have to know some of the inner workings and limitations of the styles.
 
-Go to the [Variables Guide] to learn more.
+Go to the [Variables Guide](https://github.com/idiazroncero/ojs-cleanrwd-theme/wiki/Variables-guide) to learn more.
 
 
